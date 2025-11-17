@@ -1,0 +1,132 @@
+CRITICAL - 2025-11-16 14:48:00 --> TypeError: Cannot access offset of type string on string
+[Method: GET, Route: home/edit/1]
+in APPPATH\Views\edit.php on line 24.
+ 1 SYSTEMPATH\View\View.php(226): include()
+ 2 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('edit', [], true)
+ 4 APPPATH\Controllers\Home.php(32): view('edit', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->edit('1')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\interview\\code_ignit_pro\\code_ignit_pro\\public\\index.php')
+CRITICAL - 2025-11-16 14:48:21 --> TypeError: Cannot access offset of type string on string
+[Method: GET, Route: home/edit/1]
+in APPPATH\Views\edit.php on line 24.
+ 1 SYSTEMPATH\View\View.php(226): include()
+ 2 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('edit', [], true)
+ 4 APPPATH\Controllers\Home.php(32): view('edit', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->edit('1')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\interview\\code_ignit_pro\\code_ignit_pro\\public\\index.php')
+CRITICAL - 2025-11-16 14:48:49 --> ErrorException: Attempt to read property "id" on string
+[Method: GET, Route: home/edit/1]
+in APPPATH\Views\edit.php on line 24.
+ 1 APPPATH\Views\edit.php(24): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "id" on string', 'C:\\xampp\\htdocs\\interview\\code_ignit_pro\\code_ignit_pro\\app\\Views\\edit.php', 24)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\interview\\code_ignit_pro\\code_ignit_pro\\app\\Views\\edit.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('edit', [], true)
+ 5 APPPATH\Controllers\Home.php(32): view('edit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->edit('1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\interview\\code_ignit_pro\\code_ignit_pro\\public\\index.php')
+CRITICAL - 2025-11-16 14:48:49 --> ErrorException: Attempt to read property "id" on string
+[Method: GET, Route: home/edit/1]
+in APPPATH\Views\edit.php on line 24.
+ 1 APPPATH\Views\edit.php(24): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "id" on string', 'C:\\xampp\\htdocs\\interview\\code_ignit_pro\\code_ignit_pro\\app\\Views\\edit.php', 24)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\interview\\code_ignit_pro\\code_ignit_pro\\app\\Views\\edit.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('edit', [], true)
+ 5 APPPATH\Controllers\Home.php(32): view('edit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->edit('1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\interview\\code_ignit_pro\\code_ignit_pro\\public\\index.php')
+CRITICAL - 2025-11-16 14:49:12 --> ErrorException: Attempt to read property "id" on string
+[Method: GET, Route: home/edit/1]
+in APPPATH\Views\edit.php on line 24.
+ 1 APPPATH\Views\edit.php(24): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "id" on string', 'C:\\xampp\\htdocs\\interview\\code_ignit_pro\\code_ignit_pro\\app\\Views\\edit.php', 24)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\interview\\code_ignit_pro\\code_ignit_pro\\app\\Views\\edit.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('edit', [], true)
+ 5 APPPATH\Controllers\Home.php(32): view('edit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->edit('1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\interview\\code_ignit_pro\\code_ignit_pro\\public\\index.php')
+CRITICAL - 2025-11-16 14:49:13 --> ErrorException: Attempt to read property "id" on string
+[Method: GET, Route: home/edit/1]
+in APPPATH\Views\edit.php on line 24.
+ 1 APPPATH\Views\edit.php(24): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "id" on string', 'C:\\xampp\\htdocs\\interview\\code_ignit_pro\\code_ignit_pro\\app\\Views\\edit.php', 24)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\interview\\code_ignit_pro\\code_ignit_pro\\app\\Views\\edit.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('edit', [], true)
+ 5 APPPATH\Controllers\Home.php(32): view('edit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->edit('1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\interview\\code_ignit_pro\\code_ignit_pro\\public\\index.php')
+CRITICAL - 2025-11-16 14:50:14 --> ErrorException: Attempt to read property "id" on array
+[Method: GET, Route: home/edit/1]
+in APPPATH\Views\edit.php on line 23.
+ 1 APPPATH\Views\edit.php(23): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "id" on array', 'C:\\xampp\\htdocs\\interview\\code_ignit_pro\\code_ignit_pro\\app\\Views\\edit.php', 23)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\interview\\code_ignit_pro\\code_ignit_pro\\app\\Views\\edit.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('edit', [], true)
+ 5 APPPATH\Controllers\Home.php(32): view('edit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->edit('1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\interview\\code_ignit_pro\\code_ignit_pro\\public\\index.php')
+CRITICAL - 2025-11-16 14:50:15 --> ErrorException: Attempt to read property "id" on array
+[Method: GET, Route: home/edit/1]
+in APPPATH\Views\edit.php on line 23.
+ 1 APPPATH\Views\edit.php(23): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "id" on array', 'C:\\xampp\\htdocs\\interview\\code_ignit_pro\\code_ignit_pro\\app\\Views\\edit.php', 23)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\interview\\code_ignit_pro\\code_ignit_pro\\app\\Views\\edit.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('edit', [], true)
+ 5 APPPATH\Controllers\Home.php(32): view('edit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->edit('1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\interview\\code_ignit_pro\\code_ignit_pro\\public\\index.php')
+CRITICAL - 2025-11-16 15:27:45 --> CodeIgniter\Database\Exceptions\DataException: Allowed fields must be specified for model: "App\Models\StaffModel"
+[Method: POST, Route: home/update/1]
+in SYSTEMPATH\BaseModel.php on line 1332.
+ 1 SYSTEMPATH\BaseModel.php(1332): CodeIgniter\Database\Exceptions\DataException::forInvalidAllowedFields('App\\Models\\StaffModel')
+ 2 SYSTEMPATH\BaseModel.php(1003): CodeIgniter\BaseModel->doProtectFields([...])
+ 3 SYSTEMPATH\Model.php(860): CodeIgniter\BaseModel->update([...], [...])
+ 4 APPPATH\Controllers\Home.php(45): CodeIgniter\Model->update('1', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->update('1')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\interview\\code_ignit_pro\\code_ignit_pro\\public\\index.php')
